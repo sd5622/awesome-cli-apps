@@ -285,6 +285,7 @@ Expose a service running on localhost to the public web for testing and sharing.
 - [updates](https://github.com/silverwind/updates) - Flexible npm dependency update tool.
 - [wipe-modules](https://github.com/bntzio/wipe-modules) - Remove `node_modules` of inactive projects.
 - [npm-deprecated-check](https://github.com/KID-joker/npm-deprecated-check) - Check for deprecated dependencies.
+- [env-doctor](https://github.com/sd5622/env-doctor) - Diagnose broken Node.js environments: registry drift, stale proxies, `PATH` splits, non-writable global prefixes and missing sandbox backends.
 
 ### Boilerplate
 
